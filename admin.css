@@ -64,3 +64,14 @@ main {
     font-weight: bold;
     padding: 10px 0;
 }
+
+.scrolltable{
+    height: 200px;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.visitors{
+    display: flex;
+    justify-content: space-evenly;
+}
