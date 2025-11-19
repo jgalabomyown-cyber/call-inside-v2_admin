@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="admin.css"> 
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+    <header>
+        <h1>Supabase Data Viewer</h1>
+        <p>Viewing table: <strong id="table-name">is_started</strong></p>
+    </header>
+
+    <main>
+        <section class="data-grid-container">
+            <h2>User Interactions</h2>
+            <table id="data-table">
+                <thead></thead> 
+                <tbody>
+                    <tr>
+                        <td colspan="3" class="loading-message">Loading data...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <p id="error-message" class="error-text"></p>
+    </main>
+
+    <script src="admin.js"></script>
+    <script src="visitor_count.js"></script>
+</body>
+</html>

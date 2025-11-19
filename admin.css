@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+header {
+    background-color: #06b6d4; /* Supabase blue */
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 5px solid #0891b2;
+}
+
+main {
+    padding: 20px;
+}
+
+.data-grid-container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+#data-table th, #data-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+#data-table th {
+    background-color: #e2e8f0;
+    font-weight: bold;
+    color: #4a5568;
+    cursor: pointer; /* To indicate sortability, though sort logic isn't implemented */
+}
+
+#data-table tbody tr:nth-child(even) {
+    background-color: #f7fafc;
+}
+
+#data-table tbody tr:hover {
+    background-color: #e9e9e9;
+}
+
+.loading-message, .empty-message {
+    text-align: center;
+    padding: 20px;
+    font-style: italic;
+    color: #718096;
+}
+
+.error-text {
+    color: #e53e3e; /* Red for errors */
+    font-weight: bold;
+    padding: 10px 0;
+}
